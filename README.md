@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=Data+Analytics+%26+ML+Enthusiast;Product+%26+Tech+Strategy&color=00599C&center=true&width=500&height=50&vCenter=true&size=20" alt="Typing SVG" />
 </p>
 <p align="center">
-  <b>🧑‍🎓 B.Tech @ IIT Guwahati || Chemical Science & Technology </b>
+  <b>🧑‍🎓 B.Tech @ IIT Guwahati </b>
 </p>
 <p align="center"> 
   <b>🔗 Exploring the intersection of Data, AI and Product Strategy to build impactful solutions.</b>
